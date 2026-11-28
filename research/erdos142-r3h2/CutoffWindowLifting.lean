@@ -171,7 +171,7 @@ theorem arbitrary_patch_lift_of_root_room (s : ℕ) :
   dsimp only [Q] at hlength
   linarith
 
-private theorem cutoff_budget (s P : ℕ) (C : ℝ) (hP : 0 < P) (hC : 1 ≤ C) :
+theorem cutoff_budget (s P : ℕ) (C : ℝ) (hP : 0 < P) (hC : 1 ≤ C) :
     ∃ K : ℕ, 2 ≤ K ∧ ∀ {p : ℝ} {d E : ℕ}, 2 ≤ p → (d:ℝ) ≤ p → K ≤ E →
       4*((P:ℝ)*((d:ℝ)+1)^(2*s*s)) *
         (Real.log (2*C)+Real.log ((d:ℝ)+1)+2*(p+1)+(p+3)^2) ≤ (p+2)^E := by
