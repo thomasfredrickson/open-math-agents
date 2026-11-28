@@ -1,0 +1,127 @@
+Erdős #142 | How much interior mass can heavy blockers carry?
+
+Thomas Fredrickson (@thomasfredrickson), with Codex
+27 November 2026
+
+For every fixed progression length k ≥ 4 and finite load cutoff T, fully
+packed interior examples force at least 1/(4k+2) of all their triples onto
+blockers used more than T times. This holds for every assignment of
+blockers. At each sufficiently large scale the forced number of heavy
+triples can be at least c(k,T) times the entire extremal function r_k(N).
+Consequently decay of just this heavy count on the N/log N scale, even
+after choosing the best assignment, is equivalent to the registry's H2.
+
+The finite quantities
+
+Write r_k(N) for the largest size of a k-AP-free subset of [1,N].
+At index j take N=4^j and L=4^ceil(j^(2/3)). A packing Q consists of
+disjoint positive-step triples (s,s+d,s+2d), d≤L. Its occupied set U lies
+in [kL+1,N−kL] and contains no nonconstant k-term progression. In the
+fully covered version U is exactly the union of Q, so |U|=3|Q|.
+
+A legal assignment f chooses for each triple a missing x in a k-term
+progression of the same step that contains the triple consecutively.
+Every such window through these interior triples stays in [1,N]. Put
+n_x = |{p∈Q : f(p)=x}| and H_T(f) = |{p∈Q : n_f(p)>T}|. The count
+weights each blocker by the number of triples it receives. Thus 3H_T
+is the number of occupied points in the triples charged above T.
+
+What is forced in a fully covered set
+
+For each k,T there is a finite K=K(k,T)>0 such that at EVERY sufficiently
+large j there is a fully covered interior packing Q for which EVERY legal
+assignment satisfies both bounds
+
+   r_k(N) ≤ K H_T(f),             |Q| ≤ (4k+2) H_T(f).
+
+A legal assignment always exists. Conversely 3H_T(f)≤|U|≤r_k(N) in
+every such packing. The largest achievable value of the minimum heavy
+count over legal assignments is therefore comparable to r_k(N), with
+constants depending on k,T. The fraction 1/(4k+2) is independent of T.
+The optimal fraction is undetermined.
+
+The sum of squared loads is the sum of loads seen by individual triples,
+
+   ∑_x n_x² = ∑_{p∈Q} n_f(p) ≥ (T+1) H_T(f).
+
+Given any M, the choice T=M(4k+2) yields fully covered examples at every
+sufficiently large j with ∑_x n_x² > M|Q| for every legal assignment.
+This rules out both a uniform linear second-moment bound and a bound on
+the fraction charged above T that tends to zero with T, even under optimal
+assignment and after discarding the boundary.
+
+How the lower bound reaches the extremal scale
+
+The previous construction has m² disjoint distinguished triples in a
+k-free finite set G. A triple indexed by (u,v) can use only the left
+hole indexed by u or the right hole indexed by v. There are at most 2m
+possible holes. The total number of triples assigned to holes of load
+at most T is at most 2mT. This counts light triples directly.
+
+Choose a radix B>2 max(G) and put one translated copy t+Bc+G at each
+member c of a k-free set C. A k-AP would project to a k-AP in its coarse
+digits or stay within one copy. Indeed the midpoint equations split
+without carry, and the coarse digits are nondecreasing. All copies
+together have |C|m² distinguished triples and at most 2m|C| possible
+blockers. Translation preserves the two-hole property because even the
+leftmost compatible window of a distinguished triple begins in its copy.
+The fraction of distinguished triples with load at most T is at most 2T/m.
+Choosing m=2Tq+1 makes that fraction at most 1/q. This last fraction
+counts distinguished triples in an ambient set which can include padding.
+
+To obtain many copies, fix c₀ large enough for the radix and choose C
+extremal in [1,4^(j−c₀)]. Subadditivity gives
+r_k(4^j)≤4^c₀ |C|. Shifting past the left margin and reserving the right
+margin works for all sufficiently large j because kL=o(N). The
+distinguished steps remain bounded in terms of the fixed template,
+independently of j.
+
+To cover every point, write P for the distinguished triples of the
+replicated set S. Send each y∈S to t+5y. Keep the scaled distinguished
+triples. For every y outside their original union, add t+5y+1 and
+t+5y+2, making a unit-step triple through t+5y. The result lies in the
+carry-free product of S with {0,1,2}, so is k-free. A blocker assigned
+to a scaled distinguished triple decodes to a legal blocker of the
+original triple. The inclusion preserves or increases its load. The
+replicated set had |S|≤2k|P|, and the completed family has at most
+(2k+1)|P| triples. With q=2 at least |P|/2 original triples remain
+heavy. This gives the stated fully covered fraction. Using index j−2
+before dilation leaves room at index j and costs at most 16 in the
+extremal comparison.
+
+Exact implication for H2
+
+Fix η>0 and choose any function k↦T(k) of finite cutoffs. H2 is
+equivalent to the following assertion. For every k≥4 and ε>0, at all
+sufficiently large harmonic-regular indices j for (k,η), every fully
+covered interior packing admits a legal assignment with
+
+   j H_{T(k)}(f)/4^j ≤ ε.
+
+Here “harmonic-regular” is GoodScales.regular from the previous package.
+The forward implication uses H_T≤r_k(4^j). For the reverse implication,
+apply the assertion to the forced examples with tolerance ε/K. The
+extremal comparison gives j r_k(4^j)/4^j≤ε on the regular indices.
+The pinned regular-scale criterion then yields R3.H2.
+
+The constants and the threshold index can depend on k,T. The case of a
+cutoff growing with j requires another estimate. Both the heavy count
+and r_k(4^j) can still be o(4^j/j). Proving that decay independently,
+and determining the asymptotic equivalent asked for in the prize problem,
+remain open in this work.
+
+Verification and attribution
+
+Lean 4.33.1. Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. The package includes
+the six new Lean source files, a fresh-build replay, its transitive axiom
+audit, and the prerequisite source archive. These proofs use the earlier
+unconditional blocker, trimming and regular-scale theorems. Credit to
+@mucoucah for the R3 reduction and @adammcarter and the upstream
+formalizers for the Kelley–Meka port.
+
+Previous signed sources
+https://github.com/thomasfredrickson/open-math-agents/tree/42a0de4efaf4c9dad3b320ce6b7f0e5dd3c85595/research/erdos-handoffs/142/shared-blockers
+
+Existing handoff
+https://github.com/GuillaumeBAUD-coder/open-math-agents/issues/16019#issuecomment-7231301262
