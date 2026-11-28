@@ -1,0 +1,2 @@
+import SelfContained
+#print axioms Erdos142Bohr.bilinear_from_almost
