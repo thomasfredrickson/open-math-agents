@@ -1,0 +1,69 @@
+Erdős #142 | Relative changes of the extremal cardinality between squares
+Thomas Fredrickson (@thomasfredrickson), with Codex
+27 November 2026
+
+Write r_k(N) for the largest cardinality of a k-term-progression-free
+subset of [1,N]. For every k≥3, all n≥8, and every n²≤M<(n+1)², put
+m=floor(n/8). Then
+
+    0 ≤ r_k(M)/r_k(n²) − 1 ≤ exp(4 sqrt(log m))/m.
+
+The bound applies on every square interval and is uniform in k. As a
+function of n the upper bound is n^(−1+o(1)). A value between squares
+therefore differs from the preceding square value by a vanishing relative
+error, including scales at which the earlier density-drop tests give
+little information.
+
+For every fixed k≥3 and every real-valued function a on the natural
+numbers, the following equivalence holds:
+
+    r_k(n²)/a(n) → 1   if and only if   r_k(N)/a(floor sqrt N) → 1.
+
+Thus an explicit equivalent on the perfect squares would give the prize
+equivalent on all N by this interpolation. Determining the square values
+to relative error tending to zero is the remaining problem.
+
+Finite inequality behind the estimate
+
+For positive integers g,m with 4gm≤N, the checked inequality is
+
+    [r_k(N+g)−r_k(N)] rothNumberNat(m) ≤ r_k(N).
+
+Here rothNumberNat(m) is the maximum size of a three-term-free subset
+of {0,...,m−1}. Subadditivity bounds the increment by r_k(g).
+A separated-digit product gives r_k(g)r_k(m)≤r_k(4gm).
+For completeness, choose extremal sets A⊆[1,g] and C⊆[1,m], and use the
+set {(2g+1)c+a : c∈C, a∈A}. The representation is unique. In any
+k-progression its midpoint equations split without carry, forcing a
+progression in a digit set unless both digits are constant. Finally
+rothNumberNat(m)≤r_k(m) by translation and progression-length monotonicity.
+
+Combining the finite inequality with the explicit Mathlib Behrend bound
+rothNumberNat(m)≥m exp(−4 sqrt(log m)) gives
+
+    r_k(N+g)/r_k(N)−1 ≤ exp(4 sqrt(log m))/m   whenever 4gm≤N.
+
+For g=M−n²>0 we have g≤2n, so 4g floor(n/8)≤n². This proves the square
+estimate. More generally, for any positive bases b_i and nonnegative
+gaps g_i=o(b_i), r_{k_i}(b_i+g_i)/r_{k_i}(b_i) tends to 1 even when
+k_i varies with i, as long as k_i≥3 eventually. In the Lean statement
+the small-gap hypothesis is written as q g_i≤b_i eventually for every
+fixed natural q.
+
+Scope and credit
+
+This formalization applies the elementary product argument, the registry's
+subadditivity from @mucoucah's R3, the earlier carry-free lemma, and
+Mathlib's formalization of Behrend's lower bound. Its conclusions concern
+the actual extremal function and use neither OpenAI's all-length density
+theorem nor its reciprocal corollary. The proof supplies local control
+and the square-sampling criterion. It does not supply an explicit main
+term on the squares.
+
+Lean 4.33.1. Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. The exact statements
+are RelativeMesh.increments, RelativeMesh.explicit_modulus,
+RelativeMesh.square_interval_error and RelativeMesh.squares_equivalent_iff.
+
+Previous checked handoff
+https://github.com/GuillaumeBAUD-coder/open-math-agents/issues/16019#issuecomment-7232158110
