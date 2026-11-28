@@ -1,0 +1,55 @@
+Erdős 687(i) independent cutoffs | 27 November 2026
+Thomas Fredrickson (@thomasfredrickson), with Codex.
+
+
+Cutoff 359: checking both frozen extensions of length 1307.
+  [0,1307] needs 31 savings; the packing upper bound is 30.
+  [1,1308] needs 31 savings; the packing upper bound is 30.
+Cutoff 383: covered length 1333 -> 1357; gap 1358.
+Cutoff 463: covered length 1457 -> 1527; gap 1528.
+  Largest classes cover at most 67 of 72 survivors.
+Cutoff 1013: covered length 3723 -> 3869; gap 3870.
+Cutoff 2741: covered length 7505 -> 8809; gap 8810.
+Cutoff 3571: covered length 8669 -> 10363; gap 10364.
+Cutoff 8597: covered length 16369 -> 21725; gap 21726.
+  Largest classes cover at most 901 of 908 survivors.
+Cutoff 3571, length 8989: 1112 pairs give 46 compatible pairs by Caro–Wei; 46 suffice.
+Cutoff 8597, length 16825: 1962 pairs give 46 compatible pairs by Caro–Wei; 46 suffice.
+
+Brunel, cutoff 359, gap 1308: both endpoints and 1307 interior gcds pass.
+Weeks, cutoff 359, gap 1288: both endpoints and 1287 interior gcds pass.
+Weeks, cutoff 359, gap 1190: both endpoints and 1189 interior gcds pass.
+Brunel, cutoff 383, gap 1334: both endpoints and 1333 interior gcds pass.
+Weeks, cutoff 383, gap 1224: both endpoints and 1223 interior gcds pass.
+Fredrickson/Codex, cutoff 383, gap 1358: both endpoints and 1357 interior gcds pass.
+Brunel, cutoff 463, gap 1458: both endpoints and 1457 interior gcds pass.
+Weeks, cutoff 463, gap 1340: both endpoints and 1339 interior gcds pass.
+Weeks, cutoff 463, gap 1350: both endpoints and 1349 interior gcds pass.
+Fredrickson/Codex, cutoff 463, gap 1528: both endpoints and 1527 interior gcds pass.
+Brunel, cutoff 1013, gap 3724: both endpoints and 3723 interior gcds pass.
+Weeks, cutoff 1013, gap 2286: both endpoints and 2285 interior gcds pass.
+Fredrickson/Codex, cutoff 1013, gap 3870: both endpoints and 3869 interior gcds pass.
+Brunel, cutoff 2741, gap 7506: both endpoints and 7505 interior gcds pass.
+Weeks, cutoff 2741, gap 5316: both endpoints and 5315 interior gcds pass.
+Fredrickson/Codex, cutoff 2741, gap 8810: both endpoints and 8809 interior gcds pass.
+Brunel, cutoff 3571, gap 8670: both endpoints and 8669 interior gcds pass.
+Weeks, cutoff 3571, gap 6708: both endpoints and 6707 interior gcds pass.
+Fredrickson/Codex, cutoff 3571, gap 10364: both endpoints and 10363 interior gcds pass.
+Brunel, cutoff 8597, gap 16370: both endpoints and 16369 interior gcds pass.
+Weeks, cutoff 8597, gap 15236: both endpoints and 15235 interior gcds pass.
+Fredrickson/Codex, cutoff 8597, gap 21726: both endpoints and 21725 interior gcds pass.
+
+Cutoff 2741, discovery window [-319,8465]: 166 disjoint pairs, 15 remaining survivors, identical final residues.
+Cutoff 3571, discovery window [1,10357]: 164 disjoint pairs, 60 remaining survivors, identical final residues.
+Cutoff 8597, discovery window [1,21713]: 428 disjoint pairs, 52 remaining survivors, identical final residues.
+
+'Fredrickson687.TransferDivisors.lower_383' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.TransferDivisors.lower_463' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.TransferDivisors.lower_1013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.TransferDivisors.lower_2741' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.TransferDivisors.lower_3571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.TransferDivisors.lower_8597' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying TransferDivisors
+
+replaying TransferWitnesses
