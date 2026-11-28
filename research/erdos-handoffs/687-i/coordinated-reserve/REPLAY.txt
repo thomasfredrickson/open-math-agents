@@ -1,0 +1,32 @@
+Independent arithmetic replay, 27 November 2026.
+
+PASS: Y(1223) >= 5215. The two neighboring coprime integers are 5216 apart.
+Weeks: all eight H200LowerBound certificates and all reflections pass; largest gap 5172.
+@francoisbrunel note 53954: length 5177, gap 5178.
+@francoisbrunel note 59935: length 5181, gap 5182.
+Earlier Fredrickson/Codex witness: length 5201, gap 5202.
+
+Phase 0: maximum 134 of 135; summed row maxima 139; fractional coverage at least 102009/100000; 14859 certificate nodes.
+Phase 0: overlap proof 5263 nodes. Distinct [133, 133, 134, 134, 134, 134]; repeats [6, 5, 3, 2, 1, 0]; independent mean between 108.939 and 108.940.
+Phase 2: maximum 134 of 135; summed row maxima 139; fractional coverage at least 101765/100000; 6045 certificate nodes.
+Phase 2: overlap proof 2157 nodes. Distinct [133, 133, 134, 134, 134, 134]; repeats [6, 5, 3, 2, 1, 0]; independent mean between 108.162 and 108.163.
+541, phase 0: 86 survivors; summed maxima 88; best with maximum rows in [83, 83]; forced repeats 0; 17 proof nodes.
+541, phase 2: 86 survivors; summed maxima 88; best with maximum rows in [84, 84]; forced repeats 0; 1 proof nodes.
+1223, phase 0: 184 survivors; summed maxima 191; best with maximum rows in [182, 182]; forced repeats 2; 22849 proof nodes.
+1223, phase 2: 184 survivors; summed maxima 191; best with maximum rows in [182, 182]; forced repeats 2; 6859 proof nodes.
+Phase 0: one-hit partition of 184; interval length 5207, gap 5208.
+Phase 2: one-hit partition of 184; interval length 5211, gap 5212.
+185 survivors covered exactly once; 5,215 consecutive positions; Jacobsthal gap 5,216.
+541 phase 0: unrestricted reserve optimum 85 of 86.
+541 phase 2: unrestricted reserve optimum 85 of 86.
+Affine plane of order 2: 3 out of 4, as predicted.
+Affine plane of order 3: 7 out of 9, as predicted.
+Affine plane of order 5: 21 out of 25, as predicted.
+Affine plane of order 7: 43 out of 49, as predicted.
+
+Lean 4.33.1 kernel replay, exit status 0 for both modules:
+replaying CoordinatedGap1223
+replaying ReserveOverlap
+
+SHA-256 of the distributed certificate ZIP:
+3126ec62c484997399fd3ef0fd51a398afc90ef930a1f1d668f080a67d607a32
