@@ -1,0 +1,39 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Compiled Erdos142SharedBlocker.lean
+Compiled Erdos142BlockerThreshold.lean
+Compiled Erdos142BlockerChoices.lean
+Compiled Erdos142ForcedBlocker.lean
+Compiled Erdos142InteriorPacking.lean
+'SharedBlocker.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.multiplicity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.le_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.full_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.sharp_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.arbitrary_slots_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.h2_iff_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.h2_iff_regular_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBlocker.no_triple_below_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.split_digits' depends on axioms: [propext, Quot.sound]
+'BlockerChoices.label_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.site_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.disjoint_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.occupied_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.only_two_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.assignment_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockerChoices.alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedBlocker.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedBlocker.internal_hub' depends on axioms: [propext, Quot.sound]
+'ForcedBlocker.occupied_and_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedBlocker.disjoint_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedBlocker.optimal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedBlocker.at_short_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InteriorPacking.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InteriorPacking.boundary_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InteriorPacking.h2_iff_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InteriorPacking.h2_iff_all_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed all 30 declaration checks.

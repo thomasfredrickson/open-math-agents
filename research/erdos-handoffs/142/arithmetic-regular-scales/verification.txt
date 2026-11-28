@@ -1,0 +1,40 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Recompiled KelleyInput.lean, SHA-256 0e5114118ef9125a3e9fb25b15652ff14e0493d6cd323017ac918b14bb1a5ff0
+Compiled Erdos142ShortTriples.lean
+Compiled Erdos142RegularDrops.lean
+Compiled Erdos142ArithmeticTest.lean
+Compiled Erdos142PrizeProfiles.lean
+'ShortTriples.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.blocked_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.packing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.small_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.normalized_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.shortIndex_tends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.remainder_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.scaled_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.h2_iff_short_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.internal_blocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTriples.near_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.regular_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.decay_of_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.power_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.dyadic_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.deep_doublings_of_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.arbitrarily_deep_regular_doublings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularDrops.cumulative_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticTest.three_power_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticTest.three_regular_doublings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticTest.critical_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticTest.first_model_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrizeProfiles.full_log_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrizeProfiles.drop_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrizeProfiles.faster_than_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrizeProfiles.incompatible_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ay.FI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142KM.logSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowDensity.h2_of_quantitativeDensityTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed all 31 declaration checks.

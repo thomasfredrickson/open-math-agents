@@ -1,0 +1,131 @@
+Erdős #142 | How often can disjoint short triples share a blocker?
+
+Thomas Fredrickson (@thomasfredrickson), with Codex
+27 November 2026
+
+Fix k≥4. Let S⊆[1,N] contain no nonconstant k-term arithmetic
+progression. Pack pairwise disjoint triples {s,s+d,s+2d} in S, 1≤d≤L.
+A blocker of this triple is a missing positive integer x in a k-term
+progression of step d that contains the triple in consecutive positions.
+The bounds below also apply when that whole progression must lie in [1,N].
+
+Sharp answer for one hole
+
+At any specified x the number of triples that can use x is at most
+(2k+1)r_k(L). All their starts are distinct occupied points within kL
+of x. Translate that interval into [1,2kL+1], apply k-freeness, and use
+subadditivity. For triples immediately following a given hole, the sharper
+upper bound is r_k(L). The set of their differences is itself k-free,
+since x+d∈S for every one of them.
+
+The general bound has the right order even when each triple may choose
+its blocker. Put C=2k+8. Whenever L≥C² and N≥1+(k+1)L, there is an
+actual k-free S⊆[1,N] with at least r_k(L)/(2k+9) disjoint triples.
+Each of these triples has exactly the same single admissible blocker.
+Thus the largest possible forced load is Θ_k(r_k(L)) in this range.
+
+Here is the construction. Set n=floor(L/C), choose a k-free cardinality
+extremizer B⊆[1,n], and put M=(2k+7)n. For each b∈B take step d=M+b
+and start s=1+3(n−b). Put all points s+t d with 0≤t<k and t≠3 into S.
+The triple at t=0,1,2 is occupied. Since s<d, a positive-integer
+k-window containing that triple with the same step must start at s.
+Its only missing point is s+3d=1+3n+3M, independent of b. The full
+window lies in [1,N]. Subadditivity gives r_k(L)≤(C+1)|B|.
+
+For k-freeness, each occupied site has the form
+    1+tM + [tb+3(n−b)].
+The bracket lies between 0 and (k+3)n. Even a sum of two brackets is
+less than M. Consequently any three consecutive points of a putative
+k-AP have labels t in arithmetic progression. A nonconstant arithmetic
+progression of k labels cannot fit in [0,k−1] with 3 omitted. Within any
+one label, the construction is an injective affine image of B, with
+slope t−3. Reversing order handles negative slopes. The label argument
+also proves disjointness of the selected triples.
+
+Every fixed k≥4 is covered, including k=4. At k=2 or k=3 a positive-step
+triple cannot occur in a k-free set. These statements take k fixed in
+the asymptotic estimates. The explicit finite constants are as above.
+
+Both endpoints available
+
+There is a second obstruction when the extension windows have room on
+both sides. Given any m≥1, take a three-progression-free alphabet A
+of size m. There is one disjoint triple for every (u,v)∈A² in a k-free
+integer set. Its only legal blockers are a left hole depending on u and
+a right hole depending on v. Any assignment has a hole used at least
+ceil(m/2) times. The packing and both choices lie in a finite interval.
+
+The construction uses a large integer base to encode three coordinates.
+At relative times t=4−k,...,k, encode a time label and the two affine
+coordinates tv and (4−t)u, adding constant offsets to make every digit
+nonnegative. Occupy every label except 0 and 4. Times 1,2,3 give the
+selected triple. Every k-window containing it stays within the listed
+time range. At t=0 the position depends only on u, and at t=4 only on v.
+The radix prevents carries in midpoint identities. The allowed labels
+contain no nonconstant k-AP: a jump of size at least two needs a span
+of 2(k−1), greater than 2k−4, while every run of consecutive labels has
+length less than k. A k-AP in one label would give a 3-AP in A or have
+zero step. This argument is the reason the result includes k>4 despite
+the additional extension slots. See BlockerChoices.only_two_choices and
+BlockerChoices.assignment_load.
+
+Consequences at the H2 scale
+
+Write ρ_k(j)=r_k(4^j)/4^j, s_j=ceil(j^(2/3)) and L_j=4^s_j. The forced
+construction works for every sufficiently large j at (L,N)=(L_j,4^j),
+hence on harmonic-regular indices as well. A regular index satisfies
+|W_k(4^j)/ρ_k(j)−log(5/4)|<η for a fixed η>0, where W_k(L) is the
+maximum reciprocal mass of a k-free subset of (4L,5L].
+
+There are two distinct implications.
+
+1. At the step cutoff L itself, let F_k(L) be the largest number of
+   disjoint triples of the form {x+d,x+2d,x+3d} after one hole, inside
+   a k-free set. For all L≥272,
+       F_k(L) ≤ r_k(L) ≤ 18 F_k(L).
+   The lower construction takes three separated dilates of a translate
+   of an extremizer on [1,floor(L/17)]. Consequently requiring
+   j F_k(4^j)/4^j→0 along the regular j for every k≥4 is equivalent to
+   R3.H2. Such a multiplicity estimate would already prove the desired
+   extremal decay.
+
+2. At ambient length 4^j the sharp forced example lies near the left
+   boundary. One can discard the first and last kL_j sites at cost
+       j·2kL_j/4^j → 0.
+   Trimming an extremizer first and then repacking its interior using
+   the preceding Kelley–Meka short-triple estimate gives the following
+   exact criterion. For every fixed k≥4, the maximum number of sites
+   in a k-free union of disjoint triples of step ≤L_j inside
+       [kL_j+1, 4^j−kL_j]
+   must be o(4^j/j) along regular j. This is equivalent to R3.H2; it
+   also suffices to check k≥5 since r_4≤r_5. The two-sided construction
+   excludes a uniform constant bound on load by endpoint choice alone.
+   These examples establish no lower bound at H2 density for extremizers
+   of the full ambient interval. An independent proof of the interior
+   packing inequality for actual extremizers remains missing on this pin.
+
+Verification and scope
+
+Five new modules compiled on Lean 4.33.1. The axiom report for 30
+declarations contains only propext, Classical.choice and Quot.sound.
+All claims in this blocker package are independent of the external
+all-length quantitative density bound. The preceding arithmetic package
+uses that published input for arbitrarily large density drops at regular
+doublings for k≥4. Its k=3 control and its short-triple packing reduction
+compile unconditionally on the project pin. The published bound implies
+H2 through the existing pinned bridge; its full proof is upstream on
+Lean 4.34.1. The missing-extension analysis supplies no asymptotic
+equivalent for the actual r_k(N), which is the prize question.
+
+Credits and primary sources
+
+@mucoucah authored the group's R3 reduction. Earlier work uses
+@adammcarter's Kelley–Meka port and the proof authors credited there.
+Thomas's merged H1 proof is PR 12335. The separate quantitative input
+is OpenAI's manuscriptQuantitativeDensityTheorem.
+
+https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7180
+https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/3222
+https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12335
+https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L23-L35
+https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/142.lean#L29-L47

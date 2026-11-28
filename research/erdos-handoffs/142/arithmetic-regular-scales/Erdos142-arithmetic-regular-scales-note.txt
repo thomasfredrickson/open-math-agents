@@ -1,0 +1,128 @@
+Erdős #142 | Short triples and density loss on harmonic-regular scales
+
+Write N=4^j, ρ_k(j)=r_k(N)/N and use natural logarithms. The previous
+scale-separation result characterized the registry assertion R3.H2 by
+jρ_k(j) → 0 for all k ≥ 4. Its integer countermodel has jρ(j) → 4.
+
+1. An arithmetic reduction proved on Lean 4.33.1
+
+Let S be a subset of [1,N], with N=qL. There is a union U of pairwise
+vertex-disjoint triples {a,a+d,a+2d} in S, with 1 ≤ d ≤ L, satisfying
+
+    0 ≤ |S| − |U| ≤ q r_3(L).
+
+Indeed, remove short triples as long as one remains. The residual set
+in each of the q consecutive length-L blocks is 3-AP-free. This works
+for every S. If S is k-AP-free, k ≥ 4, each packed triple also encounters
+a hole before it can extend to a k-AP. When 2kL < N the hole can be taken
+inside [1,N], on a length-k progression of the same difference containing
+the triple. This follows by extending toward a side with enough room.
+
+Take s=ceil(j^(2/3)) and L=4^s. For all sufficiently large j the pinned
+Kelley–Meka estimate r_3(L)/L ≤ 1/(log L)^2 gives
+
+    0 ≤ j(|S|−|U|)/4^j ≤ j^(−1/3)/(log 4)^2.
+
+In particular, at j|S|/4^j ≥ c > 0 the triples can cover a fraction 1−o(1)
+of S. Their step lengths are at most exp(O((log N)^(2/3))). At a putative
+model-density sequence jρ_k(j) → 4, they would have to cover
+(4+o(1))4^j/j sites in cardinality extremizers.
+
+For fixed η>0, call j regular when |W_k(4^j)/ρ_k(j)−log(5/4)|<η. Here
+W_k(L) is the largest reciprocal mass of a k-AP-free subset of (4L,5L].
+Let P_k(j) be the greatest number of SITES in a disjoint union of triples
+of step ≤4^s whose union is k-AP-free and lies in [1,4^j]. The pinned
+proof shows R3.H2 is equivalent to the following arithmetic inequality:
+
+    For each k ≥ 5, j P_k(j)/4^j → 0 along the regular j.
+
+The finite approximation has additive error at most r_3(4^s)/4^s in
+density. The k=4 conclusion follows from r_4 ≤ r_5. The Lean statement
+quantifies over every such union, equivalently over its maximum. The
+packing makes the remaining issue explicit. The missing extensions for
+different triples can use the same hole. No bound on the largest k-free
+union at this threshold is proved by counting one hole per triple.
+
+2. A regular-scale inequality excluding the critical model
+
+Fix k ≥ 3 and η>0. The earlier exception count is O(n^(1/3)) for k ≥ 5.
+For k=3,4 the pinned Behrend lower bound gives O(n^(1/2)) by the same
+weighted comparison. Both are sublinear. For every sufficiently large n,
+there exists j in [n,2n) for which j, 2j and 4j are all regular. To see
+this, each failure under multiplication by 1, 2 or 4 maps injectively
+to an exceptional index below 8n. Three times that count is less than n.
+
+Consequently, if T ≥ 0 and ρ_k(2n)>T²ρ_k(4n), one of the doublings starting
+at j or 2j has ρ_k(i)>Tρ_k(2i), with both endpoints regular. Monotonicity
+and [2n,4n] contained in [j,4j] give the transfer. This assertion uses
+only the pinned project estimates.
+
+The arithmetic input giving arbitrarily large initial losses is the
+published Lean conclusion OAI.Erdos3.manuscriptQuantitativeDensityTheorem.
+Its source proposition gives, for constants C,c,θ>0 depending on k,
+
+    r_k(N)/N ≤ C exp(−c (log log N)^(1+θ)),    N ≥ 3.
+
+This is the precise inequality used here. The paper states a stronger
+bound. The existing project bridge equates the two extremal-number
+definitions. The new pinned proof shows that for every T>0 and M there
+is j ≥ M with
+
+    j and 2j regular,       ρ_k(j) > T ρ_k(2j).
+
+In particular, the density ratio on these exact doublings is unbounded.
+If j d(j) → c₀>0, its doubling ratio d(j)/d(2j) tends to 2. This
+excludes the critical model at the level of a relative scale test.
+
+Proof. The arithmetic input gives j^pρ_k(j) → 0 for every integer p ≥ 0.
+If all late dyadic ratios were at most 2^p then (2^m)^pρ_k(2^m) would
+be eventually nondecreasing, contradicting its positivity and limit zero.
+Choose 2^p ≥ T² and use the transfer above. This gives arbitrarily late
+doublings, with no assertion that every regular doubling has this loss.
+
+The same input gives an absolute bound on the cumulative excess from the
+earlier pass. Set E(m)=log ρ_k(1)−log ρ_k(2^m)−m log 2. For suitable
+positive c,θ and a real B, at every m,
+
+    E(m) ≥ c(m log 2)^(1+θ) − m log 2 − B.
+
+It follows that E(m) → +∞ and hence H2 for the all-length input. The
+source of H2 here is the absolute arithmetic estimate. The assertion of
+arbitrarily late deep drops alone gives no such absolute rate.
+
+3. Verification scope and the prize
+
+The short-triple inequalities, packing criterion and regular-chain
+transfer are unconditional on the project pin. At k=3 the pinned
+Kelley–Meka source proves all logarithmic powers, so the deep regular
+doublings also hold unconditionally there. For k ≥ 4 the new implication
+and the cumulative lower bound have QuantitativeDensityBound k as an
+explicit hypothesis. The upstream Conclusions module supplies it on its
+own toolchain. Its full arithmetic proof has not been ported to 4.33.1
+in this pass. The verified k=3 specialization is a control for the
+method. The definition of H2 starts at k=4.
+
+Two scalar densities show what the new numerical bounds leave open.
+The profiles d_a(j)=exp(−a j^(1/3)) for a=1,2 obey every inverse power
+of j asymptotically and have −log d_a(j)=a j^(1/3). Both obey the finite
+large-drop budget t D(J,m,t) ≤ a m (J+m)^(1/3), where D counts j<J
+with d_a(j+m) ≤ exp(−t)d_a(j). Yet d_2(j)/d_1(j) → 0. These are scalar
+profiles. The prize asks for an asymptotic equivalent for the actual
+integer extremal counts. No such equivalent is obtained.
+
+Primary sources
+
+The pinned prize statement and its separate little-o variant:
+https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/142.lean#L29-L47
+
+The exact upstream quantitative proposition and its proof entry point:
+https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Progressions/Model.lean#L29-L37
+https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L23-L35
+
+Kelley and Meka, Strong Bounds for 3-Progressions:
+https://arxiv.org/abs/2302.05537
+
+The pinned Kelley–Meka source is the project's earlier KelleyInput.lean,
+from the registry port credited to @adammcarter and the upstream formal
+authors named in that source. The prior density and packing bridge uses
+@mucoucah's R3. The replay bundle preserves the previous sources.
