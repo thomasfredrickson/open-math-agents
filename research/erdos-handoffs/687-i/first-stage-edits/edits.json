@@ -1,0 +1,164 @@
+[
+ {
+  "x": 383,
+  "length": 1357,
+  "signed_original": 61,
+  "signed_best_one": [
+   60,
+   191,
+   84
+  ],
+  "signed_best_tail_holes": 2,
+  "signed_safe_one": [
+   61,
+   0,
+   0
+  ],
+  "safe_steps": [],
+  "signed_safe_final": 61,
+  "zero": 174,
+  "parity": 115,
+  "best_one_from_zero": [
+   115,
+   2,
+   1
+  ],
+  "first_four_nonzero": 109
+ },
+ {
+  "x": 463,
+  "length": 1527,
+  "signed_original": 72,
+  "signed_best_one": [
+   71,
+   107,
+   103
+  ],
+  "signed_best_tail_holes": 3,
+  "signed_safe_one": [
+   72,
+   0,
+   0
+  ],
+  "safe_steps": [],
+  "signed_safe_final": 72,
+  "zero": 191,
+  "parity": 120,
+  "best_one_from_zero": [
+   120,
+   2,
+   1
+  ],
+  "first_four_nonzero": 116
+ },
+ {
+  "x": 1013,
+  "length": 3869,
+  "signed_original": 141,
+  "signed_best_one": [
+   140,
+   271,
+   77
+  ],
+  "signed_best_tail_holes": 3,
+  "signed_safe_one": [
+   141,
+   0,
+   0
+  ],
+  "safe_steps": [],
+  "signed_safe_final": 141,
+  "zero": 440,
+  "parity": 277,
+  "best_one_from_zero": [
+   277,
+   2,
+   1
+  ],
+  "first_four_nonzero": 215
+ },
+ {
+  "x": 2741,
+  "length": 8809,
+  "signed_original": 347,
+  "signed_best_one": [
+   344,
+   149,
+   89
+  ],
+  "signed_best_tail_holes": 4,
+  "signed_safe_one": [
+   347,
+   0,
+   0
+  ],
+  "safe_steps": [],
+  "signed_safe_final": 347,
+  "zero": 878,
+  "parity": 501,
+  "best_one_from_zero": [
+   501,
+   2,
+   1
+  ],
+  "first_four_nonzero": 328
+ },
+ {
+  "x": 3571,
+  "length": 10363,
+  "signed_original": 388,
+  "signed_best_one": [
+   385,
+   149,
+   60
+  ],
+  "signed_best_tail_holes": 4,
+  "signed_safe_one": [
+   388,
+   0,
+   0
+  ],
+  "safe_steps": [],
+  "signed_safe_final": 388,
+  "zero": 995,
+  "parity": 528,
+  "best_one_from_zero": [
+   528,
+   2,
+   1
+  ],
+  "first_four_nonzero": 339
+ },
+ {
+  "x": 8597,
+  "length": 21725,
+  "signed_original": 908,
+  "signed_best_one": [
+   903,
+   577,
+   368
+  ],
+  "signed_best_tail_holes": 1,
+  "signed_safe_one": [
+   904,
+   1049,
+   150
+  ],
+  "safe_steps": [
+   [
+    904,
+    1049,
+    150
+   ]
+  ],
+  "signed_safe_final": 904,
+  "zero": 1846,
+  "parity": 872,
+  "best_one_from_zero": [
+   872,
+   2,
+   1
+  ],
+  "first_four_nonzero": 510
+ }
+]

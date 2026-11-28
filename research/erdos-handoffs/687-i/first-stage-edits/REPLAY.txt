@@ -1,0 +1,60 @@
+Thomas Fredrickson (@thomasfredrickson), with Codex
+27 November 2026
+
+cutoff | anchored zero, parity, best one (count, prime), four | original, best one (count, prime), tail preserved, final, steps
+383 | 174 | 115 | (115, 2) | 109 | 61 | (60, 191) | 61 | 61 | 0
+463 | 191 | 120 | (120, 2) | 116 | 72 | (71, 107) | 72 | 72 | 0
+1013 | 440 | 277 | (277, 2) | 215 | 141 | (140, 271) | 141 | 141 | 0
+2741 | 878 | 501 | (501, 2) | 328 | 347 | (344, 149) | 347 | 347 | 0
+3571 | 995 | 528 | (528, 2) | 339 | 388 | (385, 149) | 388 | 388 | 0
+8597 | 1846 | 872 | (872, 2) | 510 | 908 | (903, 577) | 904 | 904 | 1
+
+Original and anchored one-edit optima reproduced on all six intervals by exclusion masks.
+8597: 480 assigned survivors; both endpoint gcds and all 22565 interior gcds pass.
+
+2520 fixed-budget subset comparisons passed, plus the one-prime formulas and 16/9 crossing.
+x | edits | zero | parity | first b residues 1 | first b residues p-1 | leading count
+9000 | 3 | 2531 | 1669 | 905 | 909 | 725.9
+90000 | 3 | 20397 | 13197 | 6291 | 6301 | 5793.9
+900000 | 4 | 170648 | 109255 | 42481 | 42536 | 40173.2
+
+Previous certificate replays against Weeks and Brunel source data
+Cutoff 359: checking both frozen extensions of length 1307.
+  [0,1307] needs 31 savings; the packing upper bound is 30.
+  [1,1308] needs 31 savings; the packing upper bound is 30.
+Cutoff 383: covered length 1333 -> 1357; gap 1358.
+Cutoff 463: covered length 1457 -> 1527; gap 1528.
+  Largest classes cover at most 67 of 72 survivors.
+Cutoff 1013: covered length 3723 -> 3869; gap 3870.
+Cutoff 2741: covered length 7505 -> 8809; gap 8810.
+Cutoff 3571: covered length 8669 -> 10363; gap 10364.
+Cutoff 8597: covered length 16369 -> 21725; gap 21726.
+  Largest classes cover at most 901 of 908 survivors.
+Cutoff 3571, length 8989: 1112 pairs give 46 compatible pairs by Caro–Wei; 46 suffice.
+Cutoff 8597, length 16825: 1962 pairs give 46 compatible pairs by Caro–Wei; 46 suffice.
+Brunel, cutoff 359, gap 1308: both endpoints and 1307 interior gcds pass.
+Weeks, cutoff 359, gap 1288: both endpoints and 1287 interior gcds pass.
+Weeks, cutoff 359, gap 1190: both endpoints and 1189 interior gcds pass.
+Brunel, cutoff 383, gap 1334: both endpoints and 1333 interior gcds pass.
+Weeks, cutoff 383, gap 1224: both endpoints and 1223 interior gcds pass.
+Fredrickson/Codex, cutoff 383, gap 1358: both endpoints and 1357 interior gcds pass.
+Brunel, cutoff 463, gap 1458: both endpoints and 1457 interior gcds pass.
+Weeks, cutoff 463, gap 1340: both endpoints and 1339 interior gcds pass.
+Weeks, cutoff 463, gap 1350: both endpoints and 1349 interior gcds pass.
+Fredrickson/Codex, cutoff 463, gap 1528: both endpoints and 1527 interior gcds pass.
+Brunel, cutoff 1013, gap 3724: both endpoints and 3723 interior gcds pass.
+Weeks, cutoff 1013, gap 2286: both endpoints and 2285 interior gcds pass.
+Fredrickson/Codex, cutoff 1013, gap 3870: both endpoints and 3869 interior gcds pass.
+Brunel, cutoff 2741, gap 7506: both endpoints and 7505 interior gcds pass.
+Weeks, cutoff 2741, gap 5316: both endpoints and 5315 interior gcds pass.
+Fredrickson/Codex, cutoff 2741, gap 8810: both endpoints and 8809 interior gcds pass.
+Brunel, cutoff 3571, gap 8670: both endpoints and 8669 interior gcds pass.
+Weeks, cutoff 3571, gap 6708: both endpoints and 6707 interior gcds pass.
+Fredrickson/Codex, cutoff 3571, gap 10364: both endpoints and 10363 interior gcds pass.
+Brunel, cutoff 8597, gap 16370: both endpoints and 16369 interior gcds pass.
+Weeks, cutoff 8597, gap 15236: both endpoints and 15235 interior gcds pass.
+Fredrickson/Codex, cutoff 8597, gap 21726: both endpoints and 21725 interior gcds pass.
+
+Lean 4.33.1, Formal Conjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'Fredrickson687.EditedGap.lower_8597' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EditedGap8597
