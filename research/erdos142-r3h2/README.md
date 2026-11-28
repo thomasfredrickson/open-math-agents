@@ -8,6 +8,10 @@ Two inputs remain on this route for every progression length at least four: an i
 | --- | --- |
 | Erdos142SparseDescent | A prime-length block handles rank-zero lifting with exponent 2. A one-coordinate seed and positive-rank lifting suffice for sparse descent. |
 | RationalLifting | A rationally controlled lowest layer can be removed. Induction over weights reduces one-coordinate positive-rank lifting to the case with neither the specified periodic approximation nor a controlled lowest-layer model. |
+| Erdos142RationalRows | Triangular rows with a common denominator q and integer-polynomial numerators have period q^d at rank d. A bound on the mean row error suffices for lifting. |
+| CutoffWindowLifting | Every scored patch lifts near the length cutoff, including uncontrolled real phases. A separate prime-block argument applies at every length if the global mean has sufficient surplus. |
+| BeyondCutoffLifting | The remaining rule concerns larger boxes where both the global mean and the input patch score at the output target fall below the specified thresholds. |
+| BeyondCutoffLower | The one-coordinate prime seed and that restricted lifting rule imply the catalogue’s lower variant. |
 | LowerVariant | A one-coordinate prime-box seed and this residual lifting theorem suffice for the catalogue’s entire lower variant. |
 | PatchSourceBridge | Those same two inputs produce the scored polynomial patch required by the R3 sparse reduction. |
 | AffinePatchReuse | A scored patch gives the actual affine subprogression, its one-based preimage in the set, and the power reserve used in R1. |
@@ -20,6 +24,8 @@ Two inputs remain on this route for every progression length at least four: an i
 | ScoredWindowCRT | A scored rank-d cyclic patch gives a rank-(d+1) windowed patch in CRT coordinates, with the stated Lipschitz cost. |
 | IntegralChartKernel | A controlled chart partition produces a kernel retaining at least the total score divided by the number of charts. |
 | CheckedTerminal | The standalone fixed-density terminal proof adapted from Gabriel Dahia's finite Szemerédi formalization. |
+
+For each degree `s`, the cutoff-window theorem supplies constants `P > 0` and `K ≥ 2`. Write `U = (p+2)^E` and `Q = P(d+1)^(2s²)` for input rank `d`. If `E ≥ K` and `U ≤ log N ≤ U + U/(4Q)`, the absolute rule at `p` gives its full target and rank bound at cost `U` for an arbitrary scored input patch. At every length above `exp U`, global mean at least `a + 2 exp(p-U)` also suffices. The full-target conclusions use the absolute rule as a hypothesis. The next rank-one case permits real phases beyond the window with low global mean, after the approximation and score exclusions in `BeyondCutoffLifting`.
 
 ## Replaying the proofs
 
