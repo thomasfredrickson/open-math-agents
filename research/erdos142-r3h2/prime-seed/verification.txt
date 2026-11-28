@@ -1,0 +1,36 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R3
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R3_H2_R1
+Checking Erdos142SparseDescent
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R1
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R1
+Checking CheckedTerminal
+Checking PrimeTerminal
+Checking ManuscriptThreshold
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R2
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1
+Checking CheckedThreeTerm
+Checking PrimeTriples
+Checking RadixPatch
+Checking PrimeRadixBound
+Checking ResidueAverages
+Checking OMAReductions.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R1
+Checking PatchSourceBridge
+Checking ResidualPrimeSeed
+Checking Audit
+'Erdos142PrimeSeed.prime_seed_of_manuscript_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_seed_of_one_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_seed_iff_sparse_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.exists_periodic_radix_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_patch_at_radix_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_seed_moderate_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.patch_of_residue_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_patch_of_residue_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.heavy_triple_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_seed_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.prime_seed_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PrimeSeed.source_of_residual_and_lifting' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 19 modules including the audit.

@@ -1,0 +1,17 @@
+import ManuscriptThreshold
+import PrimeTriples
+import ResidualPrimeSeed
+/-! Axiom audit of the prime-seed endpoints. -/
+#print axioms Erdos142PrimeSeed.prime_seed_of_manuscript_threshold
+#print axioms Erdos142PrimeSeed.prime_seed_of_one_scale
+#print axioms Erdos142PrimeSeed.prime_seed_iff_sparse_range
+#print axioms Erdos142PrimeSeed.exists_periodic_radix_patch
+#print axioms Erdos142PrimeSeed.positive_mass
+#print axioms Erdos142PrimeSeed.prime_patch_at_radix_scale
+#print axioms Erdos142PrimeSeed.prime_seed_moderate_moduli
+#print axioms Erdos142PrimeSeed.patch_of_residue_average
+#print axioms Erdos142PrimeSeed.prime_patch_of_residue_average
+#print axioms Erdos142PrimeSeed.heavy_triple_count
+#print axioms Erdos142PrimeSeed.prime_seed_three
+#print axioms Erdos142PrimeSeed.prime_seed_iff_residual
+#print axioms Erdos142PrimeSeed.source_of_residual_and_lifting
