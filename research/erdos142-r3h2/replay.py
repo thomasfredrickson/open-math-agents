@@ -11,6 +11,11 @@ FORMAL_CONJECTURES = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
 MATHLIB = "0df444a360eaa60ab8c11dca51a86af692955474"
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 AUDITS = {
+    "SharedDensityBounds": [
+        "Erdos142PatchInterface.R3SharedBounds.four_term",
+        "Erdos142PatchInterface.R3SharedBounds.five_and_above",
+        "Erdos142PatchInterface.R3SharedBounds.window_from_pointwise",
+    ],
     "Erdos142SparseDescent": ["Erdos142Lifting.one_dimensional_zero_rank_lifting"],
     "RationalLifting": ["Erdos142Lifting.rank_one_rational_polynomial_lift",
                         "Erdos142Lifting.rational_lowest_layer_quotient",
