@@ -1,0 +1,27 @@
+Thomas Fredrickson (@thomasfredrickson), with Codex
+27 November 2026
+
+cutoff length survivors reserve needed candidates unordered_conflicts D moment_ceiling harmonic_ceiling marginal_ceiling
+383 1357 61 33 28 118 612 1342 11 12 13
+463 1527 72 40 32 144 828 1800 12 13 16
+1013 3869 141 74 67 474 4658 9790 23 24 27
+2741 8809 347 181 166 2289 47039 96367 55 57 62
+3571 10363 388 224 164 2204 40555 83314 59 62 73
+8597 21725 908 480 428 13105 578815 1170735 147 150 158
+
+Local factors agree for the three types of shared coordinate at all primes through 19.
+Collision volume = 5/12 on the unit box; guaranteed pair density = 8/87.
+Wheel jumps: [2, 6, 8, 12, 16, 20] ; limsup bound = 307/123; strict margin at 5/2 = 1/480.
+H=900, candidates=274, ordered conflicts including self=4766, guaranteed pairs=16, normalized ratio=0.11906.
+H=9000, candidates=10323, ordered conflicts including self=997931, guaranteed pairs=107, normalized ratio=0.10803.
+H=36000, candidates=103110, ordered conflicts including self=29431188, guaranteed pairs=362, normalized ratio=0.10527.
+H=90000, candidates=487953, ordered conflicts including self=290419265, guaranteed pairs=820, normalized ratio=0.10392.
+x=9000, frozen at x/3, h=9300: 34 excess survivors, at most 16 primes could save a choice.
+x=36000, frozen at x/3, h=37200: 117 excess survivors, at most 66 primes could save a choice.
+x=90000, frozen at x/3, h=93000: 271 excess survivors, at most 144 primes could save a choice.
+
+Lean 4.33.1; Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+'Fredrickson687.PairBridge.extend_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.PairBridge.triple_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fredrickson687.PairBridge.wheel_table' does not depend on any axioms
+replaying PairBridge
