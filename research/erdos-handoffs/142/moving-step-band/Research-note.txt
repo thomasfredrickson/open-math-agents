@@ -1,0 +1,138 @@
+Erdős #142 | Heavy triples in one moving interval of steps
+Thomas Fredrickson (@thomasfredrickson), with Codex
+27 November 2026
+
+A packing whose steps all lie within a fixed additive distance of one
+another can force heavy blocker mass comparable to the entire extremal
+function. The interval of steps can be placed at any prescribed location
+inside the short-step cutoff. A separate upper bound controls how many
+triples at those steps can use any one blocker.
+
+The test
+
+Fix k≥4, a load cutoff T, N=4^j, and L=4^ceil(j^(2/3)). A fully covered
+packing Q is a family of disjoint triples (s,s+d,s+2d), 1≤d≤L. Its union
+U lies in [kL+1,N−kL] and contains no nonconstant k-term progression.
+Assign each triple to a missing point in a k-term progression of the same
+step containing that triple consecutively. Write H_T(f) for the number
+of triples assigned by f to a point used more than T times. Every packing
+has a legal assignment, and the relevant k-term windows stay in [1,N].
+
+Test the following candidate at X_j=floor(L/2). For every fixed width W,
+does confining all steps to [X_j,X_j+W] force min_f H_T(f)=o(r_k(N))
+uniformly over these packings as j grows? This is a stronger saving than
+an absolute bound of o(N/j) when r_k(N) itself is small. The previously
+published fixed-step templates eventually lie below this moving window.
+
+Theorem and consequences
+
+For every k≥4 and T there are integers W=W(k,T) and K=K(k,T)>0 such
+that for all sufficiently large j and EVERY X with X+W≤L there is a
+fully covered interior packing Q with all steps in [X,X+W]. Every legal
+assignment f satisfies
+
+    r_k(N) ≤ K H_T(f),            |Q| ≤ (4k+2) H_T(f).
+
+The same constants and starting index work for every permitted X.
+Conversely, 3H_T(f)≤|U|≤r_k(N). Thus even the worst packing in a single
+prescribed moving band, optimized over its legal assignments, has heavy
+count of extremal order. At X_j=floor(L/2) the relative step spread
+W/X_j tends to zero. The candidate saving fails there, including along
+any unbounded sequence of tested regular indices.
+
+There is a useful positive bound. Fix a hole x and look at all compatible
+triples in any subfamily whose steps belong to
+{X+G u : 0≤u≤W}. At most (2k+1)r_k(W+1) such triples can use x, uniformly
+in X and in the spacing G. To see this, group triples by the signed number
+of steps from x to their start. In one group the starts are an affine
+function of u. An occupied nonconstant k-progression of slot indices
+would give a k-progression of starts, with reversal if necessary. Distinct
+triples have distinct starts. Each group therefore uses at most r_k(W+1)
+slot indices. The Lean proof also covers a zero slope or zero spacing.
+
+In particular, if the whole packing uses such a grid and T is at least
+this capacity, H_T(f)=0. In the lower bound the width can be chosen after
+T. The upper bound controls each blocker, whereas the construction repeats
+many groups of triples over different blockers.
+
+Construction
+
+In the earlier two-hole pattern, m² distinguished triples are indexed
+by pairs (u,v) in a three-term-free alphabet of size m. A site has an
+integer value g and a layer b determined by g. Along each distinguished
+triple, b advances by one and g advances by d₀, where all d₀ are bounded
+by a fixed D. Only two extensions can be missing, one indexed by u and
+one by v. Take m=4T+2.
+
+For a k-free set of centers C, pick fixed radices B>2 max g and
+J>2 max b. Write c=q h+r, 0≤r<h, at each center c∈C. Encode the
+site (g,b), up to a common translation, by
+
+    g+B(r+2h(b+Jq)).
+
+The four digits split in every midpoint identity. In a putative k-AP
+the center c and old value g each form a progression inside a k-free
+set, so each is constant. The layer is determined by g. This gives
+k-freeness, while unique decoding preserves disjointness across copies.
+Each distinguished step is now Y+d₀ with Y=2Bh. Every compatible
+extension window still follows the same layers of that triple, so only
+the two designated holes per pair can be used. Across all copies the
+light triples number at most 2mT|C|.
+
+The maximum encoded value is bounded by
+(B+2BJ) max C + YJ + max g. The coefficient of max C is independent
+of h. This allows C to be extremal in [1,4^(j−c₀)] with c₀ fixed.
+Subadditivity then gives r_k(4^j)≤4^c₀|C|. The additive margins fit
+because L=o(N).
+
+To cover every auxiliary point while keeping every step in the band,
+send each occupied y to t+5y. For each point outside the distinguished
+triples, complete its image to a triple with step 5Y+1. The three
+positions have residues 0,1,2 relative to t modulo 5. In any k-AP
+these residue digits would themselves form a progression in {0,1,2},
+hence are constant. Decoding then gives a progression among the old
+occupied points. A blocker of a scaled distinguished triple decodes
+to a legal original blocker. Completing the packing costs at most a
+factor 2k+1 in triple count.
+
+The completed distinguished steps are 5Y+5d₀ and the added steps
+are 5Y+1. Taking h=floor(X/(10B))+1 gives X≤5Y≤X+10B. The proof uses
+W=10B+5D+1. Its size and the comparison factor K can be large.
+
+Exact H2 implication
+
+Fix η>0 and any cutoff function k↦T(k). There is a fixed width W(k)
+for each k such that the following test is equivalent to R3.H2. Choose
+the band locations X(k,j) in advance, subject to X(k,j)+W(k)≤L eventually
+for each k. For every fixed k≥4, at its harmonic-regular indices, every
+fully covered interior packing having all its steps in that band must
+admit an assignment with H_{T(k)}(f)=o(4^j/j), uniformly over packings.
+One concrete choice is X(k,j)=floor(L/2) for all k.
+
+H2 supplies the upper bound via r_k(4^j). In the reverse direction the
+constructed packing converts any asserted bound for its optimal heavy
+count into the required regular-scale extremal bound, losing only the
+fixed factor K. A proof of the absolute o(4^j/j) estimate still requires
+new input. Both counts could decay at that rate. The asymptotic equivalent
+for r_k(N) asked for in the prize problem remains outside this result.
+
+Finite check and replay
+
+For k=4, alphabet {0,1,3}, and three centers, an independent Python
+check enumerates all 512 assignments in each copy and verifies that the
+copies have disjoint blocker supports. The minimum total H_1 is 15 of
+27 triples for each of the step intervals [20155,20272], [319579,319696],
+and [18883867,18883984]. All three packings have width 117 and lie in
+the trimmed interior at j=64. This check also verifies four-term
+progression-freeness directly from the occupied integers.
+
+Lean 4.33.1 checks the seven modules. Formal Conjectures is pinned at
+9097e2f90e66d2f6244209cb1c07f7120d17ec53 and Mathlib at
+0df444a360eaa60ab8c11dca51a86af692955474. The exact statements are
+StepBands.grid_capacity, StepBands.moving_band, and
+StepBands.h2_iff_prescribed_band. Credit to @mucoucah for R3 and to
+@adammcarter and the upstream Kelley–Meka formalizers for the prior
+regular-scale infrastructure.
+
+Previous result and existing handoff
+https://github.com/GuillaumeBAUD-coder/open-math-agents/issues/16019#issuecomment-7231672854

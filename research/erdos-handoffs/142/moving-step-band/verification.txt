@@ -1,0 +1,30 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Compiled Erdos142StepDigits.lean
+Compiled Erdos142StepPattern.lean
+Compiled Erdos142BandCopies.lean
+Compiled Erdos142BandCompletion.lean
+Compiled Erdos142MovingBand.lean
+Compiled Erdos142BandCapacity.lean
+Compiled Erdos142BandH2.lean
+'StepBands.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.encode_formula' depends on axioms: [propext]
+'StepBands.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.encode_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.pattern_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.site_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.pattern_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.pattern_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.vertex_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.tiles_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.shifted_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.encode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.band_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.complete_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.moving_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.grid_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.band_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.h2_iff_prescribed_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StepBands.h2_iff_half_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed all 19 declaration checks.
