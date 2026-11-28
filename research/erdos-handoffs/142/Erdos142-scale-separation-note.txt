@@ -1,0 +1,72 @@
+Erdős #142 | What the cube-root exception bound gives for H2
+
+Write ρ(j) = r_k(4^j)/4^j and use natural logarithms. R3.H2 says
+that the maximum reciprocal mass of a k-AP-free subset of the union
+of (4·4^j, 5·4^j] over n ≤ j < 2n tends to zero for every fixed k ≥ 4.
+The prior block-packing criterion identifies H2 with jρ(j) → 0 for
+all these k.
+
+The exact missing lower bound
+
+For positive d, let
+  E_d(m) = Σ_{i=0}^{m−1} [log(d(2^i)/d(2^(i+1))) − log 2].
+Telescoping gives
+  E_d(m) = log d(1) − log(2^m d(2^m)).
+The previous sparse sampling theorem therefore identifies H2 with the
+following assertion. For each k ≥ 4 and each real B, every sufficiently
+large m satisfies
+  Σ_{i=0}^{m−1} log(ρ(2^i)/ρ(2^(i+1))) ≥ m log 2 + B.
+The threshold is cumulative. The excess may grow arbitrarily slowly.
+This is ScaleLoss.registry_h2_iff_excess.
+
+What the cube-root bound proves for the actual extremal counts
+
+Let W_k(L) be the maximum of Σ_{x∈S} 1/x over k-AP-free subsets S of
+(4L, 5L]. Fix any η > 0. Call j regular if
+  |W_k(4^j)/ρ(j) − log(5/4)| < η.
+For k ≥ 5, the earlier cube-root theorem gives at most C(k,η)n^(1/3)
+irregular indices below n. The interval [floor(n/2),n) has at least
+n/2 indices, so it contains a regular j for every sufficiently large n.
+Antitonicity gives nρ(n) ≤ 3jρ(j) there. Thus H2 is equivalent to testing
+jρ(j) → 0 only at the regular indices for each k ≥ 5. The k = 4 clause
+follows from r_4(N) ≤ r_5(N), since a 4-AP-free set is 5-AP-free.
+The cube-root theorem is used at lengths k ≥ 5. The verified statements
+are GoodScales.regular_in_half and GoodScales.registry_h2_iff_regular.
+
+Integer models separating the numerical estimates
+
+Take a = 1, 2, 3. Set R_a(0) = 0, and for N ≥ 1 put
+  R_a(N) = ceil[ N / (1 + log N/(4 log 4))^a ],
+  d_a(j) = R_a(4^j)/4^j.
+Each R_a is nondecreasing, integer-valued, and subadditive. Each starts
+at 0, equals 1 at 1, is bounded by N, and has increments of 0 or 1.
+Each d_a is positive and nonincreasing. For all J,m ≥ 0 and t > 0 let
+  D_a(J,m,t) = #{j < J : d_a(j+m) ≤ exp(−t) d_a(j)}.
+All three models satisfy BOTH
+  −log d_a(j) ≤ (18 log 2 + 2) j^(1/3),
+  t D_a(J,m,t) ≤ (a+1)m.
+The second is uniform in J and implies the original cube-root count
+with its original constant. To see its source, the unrounded count at
+4^j is at least 2^j, so rounding adds at most 1/(j+1) to its logarithm.
+The smooth part loses at most am/(j+1) over a shift by m. For m ≥ 1,
+a t-drop therefore forces j+1 ≤ (a+1)m/t.
+
+Nevertheless j^a d_a(j) → 4^a. At a = 1, j d_1(j) → 4, and the
+cumulative excess tends to the finite value log d_1(1) − log 4.
+At a = 2 and a = 3, j d_a(j) → 0, while R_3(4^j)/R_2(4^j) → 0.
+Even adding the H2 threshold to these estimates leaves incompatible
+asymptotic orders. The numerical harmonic comparison also allows each
+d_a: assigning W(j) = d_a(j) log(5/4) gives zero error everywhere.
+That last assignment is a numerical profile. The constructed counts
+and assigned weights make no claim to realize AP-free extremizers.
+
+Scope
+
+These proofs delimit what follows from scalar scale estimates. The lower
+bound on accumulated loss for the actual k-AP-free extremizers remains
+unproved in this pass. The prize asks for an explicit asymptotic
+equivalent of the actual r_k(N). The criterion and model separation
+leave that question open.
+
+The pinned statement is in FormalConjectures/ErdosProblems/142.lean.
+https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/142.lean#L29-L47
