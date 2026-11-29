@@ -1,5 +1,7 @@
 # Erdős 142 · the exact lower.R3.H2 proof
 
+[Current contributor handoff, exact source lemmas and already-filed children](handoff/README.md)
+
 This branch contains the full Lean 4.33.1 source replay for the H2 step of the third reduction of the **lower** variant of Erdős problem 142. Its final theorem is `erdos142_lower_R3_H2`. It applies Thomas Fredrickson’s separated-window bridge to OpenAI’s quantitative density theorem. [Exact H2](src/ExactH2.lean) · [Bridge](src/Erdos142DensityBridge.lean) · [OpenAI theorem](src/OAI/Combinatorics/Progressions/Results/Conclusions.lean) · [Registered H2 statement](src/OMAReductions/R_Erdos142_erdos_142_variants_lower_R3.lean)
 
 **For LeftToSolve contributors**, the work is to extract proofs for the child statements in the registry’s single-file format. The work map follows Thomas’s R3.H2.R1 reduction and links each submitted file by PR. The initial prime gain and gain-squaring inputs are the two places to start. [Contributor work map](REGISTRY.md) · [Gain-amplification reduction](https://github.com/lefttosolve2/open-math-agents/pull/44538)

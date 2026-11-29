@@ -1,0 +1,9 @@
+import R1ManuscriptSeedBridge
+import R1ManuscriptBox
+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R1_H1_R1_H1_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1
+
+/-! The common signed chart certificate on the existing R1 rectangular branch supplies the manuscript seed at the native box dimension. -/
+theorem R1SeedBridge.from_shared (tests : OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R1_H1_R1_H1_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1.H2) : OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R1_H1_R2_H3_R1_H1_R1_H1_R1.H1 := seed tests
+theorem R1SeedBridge.endpoint (tests : OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R1_H1_R1_H1_R1_H1_R1_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1.H2) : OMA.R_Erdos142_erdos_142_variants_lower_R3.H2 :=
+  R1Dyadic.endpoint_of_max_source (OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R1_H2_R1_H1_R2_H3_R1_H1_R1_H1_R1.main (from_shared tests) R1ManuscriptBox.published_lift)
+#print axioms R1SeedBridge.endpoint
